@@ -1,0 +1,142 @@
+{
+  "local": {
+    "nombre": "Mamma Pastas",
+    "slogan": "Pastas artesanales · Mar del Plata",
+    "whatsapp": "5492235422404",
+    "telefono": "223 5422404",
+    "instagram": "mammapastasmdq",
+    "direccion": "Mar del Plata, Buenos Aires",
+    "horarios": [
+      { "dias": "Lunes a Viernes", "horas": "10:00 - 14:30 y 17:30 - 22:00" },
+      { "dias": "Sábado", "horas": "10:00 - 14:30 y 18:00 - 22:00" },
+      { "dias": "Domingo", "horas": "10:00 - 14:30 y 19:30 - 22:00" }
+    ],
+    "servicios": [
+      { "emoji": "🚚", "nombre": "Delivery" },
+      { "emoji": "🛍️", "nombre": "Take Away (Retiro en Local)" },
+      { "emoji": "🍽️", "nombre": "Venta en el Salón" },
+      { "emoji": "📦", "nombre": "Ventas por Mayor" },
+      { "emoji": "💳", "nombre": "Efectivo, Tarjetas, QR, Cuenta DNI, Transferencia" },
+      { "emoji": "📍", "nombre": "Pagos en Local y Domicilio" }
+    ]
+  },
+  "categorias": [
+    {
+      "id": "pastas-crudas",
+      "nombre": "Pastas Crudas",
+      "emoji": "🍝",
+      "descripcion": "Pastas frescas artesanales para preparar en casa",
+      "imagen": "assets/imgs/pastas-crudas.jpg",
+      "color": "#8B0000",
+      "productos": [
+        { "id": "pc1", "nombre": "Tallarines al Huevo", "precio": 2500, "descripcion": "Pasta fresca artesanal con huevo campero", "imagen": "" },
+        { "id": "pc2", "nombre": "Fettuccine Especial", "precio": 2800, "descripcion": "Fettuccine ancho artesanal, textura perfecta", "imagen": "" },
+        { "id": "pc3", "nombre": "Ñoquis de Papa", "precio": 2200, "descripcion": "Ñoquis esponjosos con papa del día", "imagen": "" },
+        { "id": "pc4", "nombre": "Ravioles de Ricota y Espinaca", "precio": 3200, "descripcion": "Rellenos con ricota fresca y espinaca salteada", "imagen": "" },
+        { "id": "pc5", "nombre": "Sorrentinos de Jamón y Queso", "precio": 3500, "descripcion": "Grandes y jugosos, relleno generoso", "imagen": "" },
+        { "id": "pc6", "nombre": "Capello d'Angelo", "precio": 2000, "descripcion": "Finos como cabellos de ángel, ideales en caldo", "imagen": "" },
+        { "id": "pc7", "nombre": "Lasagna (por kg)", "precio": 4500, "descripcion": "Hojas de lasagna frescas artesanales", "imagen": "" },
+        { "id": "pc8", "nombre": "Pappardelle", "precio": 2600, "descripcion": "Cintas anchas, perfectas con ragú", "imagen": "" }
+      ]
+    },
+    {
+      "id": "pastas-cocinadas",
+      "nombre": "Pastas Cocinadas",
+      "emoji": "🍲",
+      "descripcion": "Platos listos para calentar y disfrutar",
+      "imagen": "assets/imgs/pastas-cocinadas.jpg",
+      "color": "#5C3D1E",
+      "productos": [
+        { "id": "pco1", "nombre": "Ravioles al Pomodoro", "precio": 3800, "descripcion": "Con salsa tomate artesanal y albahaca", "imagen": "" },
+        { "id": "pco2", "nombre": "Ñoquis a la Bolognesa", "precio": 3500, "descripcion": "Con ragú de carne cocido lento", "imagen": "" },
+        { "id": "pco3", "nombre": "Tallarines al Pesto", "precio": 3200, "descripcion": "Con pesto de albahaca y piñones", "imagen": "" },
+        { "id": "pco4", "nombre": "Sorrentinos a la Crema", "precio": 4000, "descripcion": "Con salsa crema y jamón", "imagen": "" },
+        { "id": "pco5", "nombre": "Lasagna Clásica (porción)", "precio": 2800, "descripcion": "Carne, bechamel y queso gratinado", "imagen": "" },
+        { "id": "pco6", "nombre": "Lasagna Verdura (porción)", "precio": 2600, "descripcion": "Espinaca, ricota y queso gratinado", "imagen": "" }
+      ]
+    },
+    {
+      "id": "minutas",
+      "nombre": "Minutas",
+      "emoji": "🍳",
+      "descripcion": "Platos rápidos y caseros para el día a día",
+      "imagen": "assets/imgs/minutas.jpg",
+      "color": "#1A3A20",
+      "productos": [
+        { "id": "m1", "nombre": "Milanesa de Carne", "precio": 2200, "descripcion": "Milanesa artesanal rebozada, grande y jugosa", "imagen": "" },
+        { "id": "m2", "nombre": "Milanesa de Pollo", "precio": 2000, "descripcion": "Pechuga rebozada, tierna y dorada", "imagen": "" },
+        { "id": "m3", "nombre": "Suprema a la Maryland", "precio": 2400, "descripcion": "Con banana frita y puré de papas", "imagen": "" },
+        { "id": "m4", "nombre": "Pollo al Horno (porción)", "precio": 2600, "descripcion": "Medio pollo al horno, condimentado", "imagen": "" },
+        { "id": "m5", "nombre": "Revuelto Gramajo", "precio": 1800, "descripcion": "Huevo, papas, jamón y arvejas", "imagen": "" }
+      ]
+    },
+    {
+      "id": "tartas",
+      "nombre": "Tartas",
+      "emoji": "🥧",
+      "descripcion": "Tartas caseras con masa artesanal",
+      "imagen": "assets/imgs/tartas.jpg",
+      "color": "#5C4A1E",
+      "productos": [
+        { "id": "t1", "nombre": "Tarta de Puerro y Queso", "precio": 2000, "descripcion": "Masa casera, relleno cremoso", "imagen": "" },
+        { "id": "t2", "nombre": "Tarta de Espinaca y Ricota", "precio": 2000, "descripcion": "Clásica, con masa crocante", "imagen": "" },
+        { "id": "t3", "nombre": "Tarta de Choclo y Jamón", "precio": 2200, "descripcion": "Relleno suave y sabroso", "imagen": "" },
+        { "id": "t4", "nombre": "Tarta de Calabaza", "precio": 1900, "descripcion": "Con zapallo asado y queso", "imagen": "" },
+        { "id": "t5", "nombre": "Tarta de Pascualina", "precio": 2100, "descripcion": "Con espinaca, aceitunas y huevo duro", "imagen": "" }
+      ]
+    },
+    {
+      "id": "empanadas",
+      "nombre": "Empanadas",
+      "emoji": "🥟",
+      "descripcion": "Empanadas artesanales por unidad o docena",
+      "imagen": "assets/imgs/empanadas.jpg",
+      "color": "#2A1A08",
+      "productos": [
+        { "id": "e1", "nombre": "Empanada de Carne Suave (unidad)", "precio": 450, "descripcion": "Relleno de carne picada suave, cebolla y huevo", "imagen": "" },
+        { "id": "e2", "nombre": "Empanada de Carne Picante (unidad)", "precio": 450, "descripcion": "Carne con merkén y mucho sabor", "imagen": "" },
+        { "id": "e3", "nombre": "Empanada de Jamón y Queso (unidad)", "precio": 400, "descripcion": "Jamón cocido y queso fundente", "imagen": "" },
+        { "id": "e4", "nombre": "Empanada de Pollo (unidad)", "precio": 430, "descripcion": "Pollo con pimiento y especias", "imagen": "" },
+        { "id": "e5", "nombre": "Empanada de Verdura (unidad)", "precio": 400, "descripcion": "Espinaca, ricota y queso", "imagen": "" },
+        { "id": "e6", "nombre": "Docena (carne suave)", "precio": 4800, "descripcion": "12 empanadas de carne suave", "imagen": "" },
+        { "id": "e7", "nombre": "Docena mixta", "precio": 5000, "descripcion": "Tu combinación de sabores", "imagen": "" }
+      ]
+    },
+    {
+      "id": "pizzas",
+      "nombre": "Pizzas",
+      "emoji": "🍕",
+      "descripcion": "Pizzas a la piedra con masa artesanal",
+      "imagen": "assets/imgs/pizzas.jpg",
+      "color": "#1A0E00",
+      "productos": [
+        { "id": "p1", "nombre": "Mozzarella", "precio": 3500, "descripcion": "Salsa de tomate y mozzarella fresca", "imagen": "" },
+        { "id": "p2", "nombre": "Muzarella y Jamón", "precio": 3800, "descripcion": "Clásica con jamón cocido artesanal", "imagen": "" },
+        { "id": "p3", "nombre": "Especial de la Casa", "precio": 4200, "descripcion": "Mozzarella, jamón, cebolla y morrones", "imagen": "" },
+        { "id": "p4", "nombre": "Fugazzeta Rellena", "precio": 4500, "descripcion": "Rellena de queso con cebolla a la superficie", "imagen": "" },
+        { "id": "p5", "nombre": "Cuatro Quesos", "precio": 4300, "descripcion": "Mozzarella, azul, parmesano y provolone", "imagen": "" }
+      ]
+    },
+    {
+      "id": "salsas-y-quesos",
+      "nombre": "Salsas y Quesos",
+      "emoji": "🫙",
+      "descripcion": "Acompañamientos y quesos artesanales para tu pasta",
+      "imagen": "assets/imgs/salsas.jpg",
+      "color": "#4A1A00",
+      "productos": [
+        { "id": "s1", "nombre": "Salsa Bolognesa (500g)", "precio": 1800, "descripcion": "Ragú de carne cocido 4 horas, receta tradicional", "imagen": "" },
+        { "id": "s2", "nombre": "Salsa Pomodoro (500g)", "precio": 1400, "descripcion": "Tomate artesanal con albahaca fresca", "imagen": "" },
+        { "id": "s3", "nombre": "Salsa Pesto (250g)", "precio": 1600, "descripcion": "Albahaca, piñones, ajo y parmesano", "imagen": "" },
+        { "id": "s4", "nombre": "Salsa Fileto (500g)", "precio": 1300, "descripcion": "Tomate picado con aceite de oliva", "imagen": "" },
+        { "id": "s5", "nombre": "Salsa a la Crema (500ml)", "precio": 1500, "descripcion": "Crema de leche con especias", "imagen": "" },
+        { "id": "s6", "nombre": "Tuco Casero (500g)", "precio": 1600, "descripcion": "Tomate, carne y verduras salteadas", "imagen": "" },
+        { "id": "q1", "nombre": "Parmesano Rallado (250g)", "precio": 1200, "descripcion": "Parmesano curado, ideal para pastas", "imagen": "" },
+        { "id": "q2", "nombre": "Provolone Ahumado (250g)", "precio": 1400, "descripcion": "Ahumado artesanal, sabor intenso", "imagen": "" },
+        { "id": "q3", "nombre": "Mozzarella Fresca (250g)", "precio": 1100, "descripcion": "Ideal para pizzas y ensaladas", "imagen": "" },
+        { "id": "q4", "nombre": "Ricota Fresca (500g)", "precio": 900, "descripcion": "Artesanal, suave y cremosa", "imagen": "" },
+        { "id": "q5", "nombre": "Queso Crema (250g)", "precio": 1300, "descripcion": "Para untar, ideal para rellenos y dips", "imagen": "" }
+      ]
+    }
+  ]
+}

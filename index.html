@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Mamma Pastas | Artesanal</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0D0D0D">
+  
+  <!-- Configuración PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/imgs/icono.png">
+</head>
+<body id="main-body">
+
+  <!-- VIEW: HOME / CATEGORÍAS -->
+  <main id="view-home" class="view">
+    <!-- Header Hero -->
+    <header class="hero">
+      <div class="hero-bg">
+        <video autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover; opacity: 0.5; filter: grayscale(20%);">
+          <source src="assets/imgs/fondo.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero-content">
+        <!-- Logo removido por pedido del usuario -->
+        <h1 class="hero-title">Mamma<br><em>Pastas</em></h1>
+        <div class="hero-tagline" id="home-tagline">Artesanal · Mar del Plata</div>
+      </div>
+    </header>
+
+    <!-- Menú Categorías -->
+    <section class="section-menu">
+      <h2 class="section-title">Nuestro Menú</h2>
+      <div class="cat-grid" id="categorias-grid">
+        <!-- Generado por JS -->
+      </div>
+    </section>
+
+    <div class="pb-nav"></div>
+  </main>
+
+
+  <!-- VIEW: LISTA DE PRODUCTOS -->
+  <main id="view-lista" class="view hidden">
+    <header class="mp-header with-back">
+      <button class="btn-back" id="btn-back-lista" aria-label="Volver">
+        <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <div class="logo-header" id="btn-logo-lista">
+        <!-- Mini logo diamante en header -->
+        <img src="assets/imgs/logo-silueta.png" alt="Logo Silueta" class="logo-diamond" style="width:34px; height:34px; object-fit:contain;">
+        <div class="logo-text-wrap">
+          <span class="logo-name" style="font-size: 0.9rem;">Mamma Pastas</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="lista-hero" id="lista-hero">
+      <div class="lista-hero-emoji" id="lista-hero-emoji">🍝</div>
+      <div class="lista-hero-info">
+        <h2 class="lista-hero-nombre" id="lista-hero-nombre">Categoría</h2>
+        <p class="lista-hero-desc" id="lista-hero-desc">Descripción</p>
+      </div>
+    </div>
+    
+    <div class="gold-divider"></div>
+
+    <div class="productos-list" id="productos-list">
+      <!-- Generado por JS -->
+    </div>
+  </main>
+
+
+  <!-- VIEW: NOSOTROS / INFO -->
+  <main id="view-info" class="view hidden">
+    <header class="mp-header">
+      <div class="header-title">Nosotros</div>
+    </header>
+
+    <div class="info-brand">
+      <img src="assets/imgs/logo-silueta.png" alt="Logo Silueta" class="logo-info">
+      <h2>Mamma Pastas</h2>
+      <p>Pastas artesanales · MDP</p>
+    </div>
+
+    <!-- Horarios -->
+    <section class="info-section">
+      <h3 class="info-section-title">Horarios de atención</h3>
+      <div class="horarios-list" id="info-horarios">
+        <!-- JS -->
+      </div>
+    </section>
+
+    <!-- Botones de contacto -->
+    <section class="info-section">
+      <div class="contacto-grid" id="info-contacto-grid">
+        <!-- JS -->
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="info-section">
+      <h3 class="info-section-title">Nuestros Servicios</h3>
+      <div class="servicios-tags" id="info-servicios">
+        <!-- JS -->
+      </div>
+    </section>
+
+    <!-- Botón Instalar PWA -->
+    <section class="info-section" style="text-align: center; margin-top: 2rem;">
+      <button class="pwa-btn" id="btn-open-pwa-modal" style="width: auto; padding: 12px 24px;">
+        📲 Instalar Acceso Directo
+      </button>
+      <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.8rem;">Tené Mamma Pastas siempre a mano</p>
+    </section>
+
+    <!-- Mapa -->
+    <div class="mapa-wrap">
+      <iframe class="mapa-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100612.87329598818!2d-57.653457007705494!3d-38.0174092497645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9584d94d19d34209%3A0xdd9670804bfed126!2sMar%20del%20Plata%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="info-footer">
+      © 2025 Mamma Pastas · Mar del Plata, Argentina
+    </div>
+    <div class="pb-nav"></div>
+  </main>
+
+
+  <!-- POPUP DE PRODUCTO -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup">
+      <div class="popup-gallery-container" id="popup-gallery-container">
+        <div class="popup-gallery" id="popup-gallery"></div>
+        <div class="popup-dots" id="popup-dots"></div>
+      </div>
+      <div class="popup-img-placeholder" id="popup-emoji">🍝</div>
+      
+      <div class="popup-body">
+        <div class="popup-cat" id="popup-cat">CATEGORÍA</div>
+        <h3 class="popup-nombre" id="popup-nombre">Nombre</h3>
+        <p class="popup-desc" id="popup-desc">Descripción</p>
+        <div class="popup-divider"></div>
+        <div class="popup-precio-wrap">
+          <span class="popup-precio" id="popup-precio">$0</span>
+        </div>
+      </div>
+      
+      <div class="popup-footer">
+        <button class="btn-close" id="btn-close-popup">✕</button>
+        <button class="btn-wpp" id="btn-wpp-popup">
+          <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Hacer pedido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING WPP PARA CONTACTO RÁPIDO EN BACKGROUND -->
+  <a href="#" id="wpp-float-global" class="wpp-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <!-- BOTTOM NAVIGATION -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" id="nav-btn-home">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Menú</span>
+    </button>
+    <button class="nav-item" id="nav-btn-info">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+      <span>Nosotros</span>
+    </button>
+  </nav>
+
+  <!-- Modal PWA de bienvenida -->
+  <div class="pwa-modal-overlay" id="pwa-modal">
+    <div class="pwa-modal">
+      <img src="assets/icono.png" alt="Mamma Pastas Icono" class="pwa-icon">
+      <h3 class="pwa-title">¡Instalá la App!</h3>
+      <p class="pwa-text">Al instalarla, solo estás agregando un <strong>acceso directo</strong> al escritorio de tu teléfono. <br><br> ✅ No ocupa memoria extra.<br> ✅ No requiere descargas raras.<br> ✅ Acceso directo a pedir y ver precios actualizados siempre.</p>
+      <button class="pwa-btn" id="btn-instalar-pwa">Instalar Ahora</button>
+      <button class="pwa-close" onclick="cerrarPwaModal()">Quizás más tarde</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js')
+          .then(reg => console.log('Service Worker registrado', reg))
+          .catch(err => console.error('Error registrando Service Worker', err));
+      });
+    }
+  </script>
+</body>
+</html>
