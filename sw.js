@@ -5,7 +5,9 @@ const urlsToCache = [
   './styles.css',
   './app.js',
   './data/menu.json',
-  './manifest.json'
+  './manifest.json',
+  './assets/icono.png',
+  './assets/imgs/logo-silueta.png'
 ];
 
 self.addEventListener('install', event => {
